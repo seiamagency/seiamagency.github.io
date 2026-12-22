@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.seiamagency.app",
+        "sha256_cert_fingerprints": ["94:1B:D1:7E:CA:7C:35:26:51:F3:F5:F9:A3:EB:B9:08:78:98:2B:14:4A:85:24:66:1E:29:AF:BF:5D:56:D8:20"]
+      }
+    }]

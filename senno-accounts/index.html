@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حزمة الحسابات — سينو بلاست</title>
+<meta name="description" content="30 ملف Excel للحسابات الداخلية لمصنع سينو بلاست: دليل حسابات، دفاتر، خزينة وبنك، عملاء وموردين، تكاليف وتسعير، وتقارير شهرية.">
+<link rel="icon" href="logo.png">
+<style>
+  :root{
+    --navy:#2f3867; --navy-d:#232a4f; --mag:#8e2b6b;
+    --ink:#1d2333; --muted:#5d6577; --line:#dcd9d2;
+    --bg:#f7f6f3; --card:#ffffff;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Segoe UI","Helvetica Neue",Tahoma,Arial,sans-serif;
+    line-height:1.75; font-size:16px;
+  }
+  .wrap{max-width:1000px; margin:0 auto; padding:0 20px}
+  header{
+    background:linear-gradient(180deg,#ffffff 0%, #f1efe9 100%);
+    border-bottom:1px solid var(--line);
+  }
+  .head{display:flex; align-items:center; gap:18px; padding:26px 0 22px}
+  .head img{width:78px; height:78px; flex:0 0 auto}
+  .head h1{margin:0; font-size:27px; letter-spacing:-.2px; color:var(--navy)}
+  .head p{margin:4px 0 0; color:var(--muted); font-size:15px}
+  .chips{display:flex; flex-wrap:wrap; gap:8px; margin:0 0 22px; padding:0; list-style:none}
+  .chips li{
+    background:#fff; border:1px solid var(--line); border-radius:999px;
+    padding:5px 14px; font-size:13.5px; color:var(--navy); font-weight:600;
+  }
+  .cta{
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:22px; display:flex; align-items:center; justify-content:space-between;
+    gap:18px; flex-wrap:wrap; margin:0 0 34px;
+    box-shadow:0 1px 2px rgba(29,35,51,.04);
+  }
+  .cta .t{font-size:17px; font-weight:700; color:var(--navy)}
+  .cta .s{font-size:14px; color:var(--muted); margin-top:2px}
+  a.btn{
+    display:inline-block; background:var(--navy); color:#fff; text-decoration:none;
+    padding:14px 26px; border-radius:10px; font-weight:700; font-size:16.5px;
+    box-shadow:0 6px 14px rgba(47,56,103,.22);
+  }
+  a.btn:hover{background:var(--navy-d)}
+  a.btn span{display:block; font-size:12px; font-weight:400; opacity:.85; margin-top:2px}
+  h2{font-size:20px; color:var(--navy); margin:38px 0 6px}
+  h2 small{font-weight:400; font-size:14px; color:var(--muted); display:block; margin-top:2px}
+  .shots{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:16px}
+  .shots figure{margin:0; background:#fff; border:1px solid var(--line); border-radius:12px; overflow:hidden}
+  .shots img{width:100%; display:block}
+  .shots figcaption{font-size:13px; color:var(--muted); padding:9px 12px; border-top:1px solid var(--line)}
+  .group{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:6px 20px 14px; margin-top:14px}
+  .group h3{margin:14px 0 2px; font-size:16.5px; color:var(--mag)}
+  .group p.note{margin:0 0 8px; font-size:13.5px; color:var(--muted)}
+  ol.files{list-style:none; margin:0; padding:0}
+  ol.files li{display:flex; gap:10px; padding:8px 0; border-top:1px dashed var(--line); font-size:15px}
+  ol.files li:first-child{border-top:0}
+  ol.files .n{
+    flex:0 0 26px; height:26px; border-radius:7px; background:#eef0f6; color:var(--navy);
+    font-size:12.5px; font-weight:700; display:flex; align-items:center; justify-content:center;
+    margin-top:2px;
+  }
+  ol.files .f{flex:1}
+  ol.files .d{color:var(--muted); font-size:13.5px; display:block}
+  .how{background:#fff; border:1px solid var(--line); border-radius:14px; padding:18px 22px; margin-top:34px}
+  .how ol{margin:8px 0 0; padding-inline-start:22px}
+  .how li{margin-bottom:6px; font-size:15px}
+  footer{margin:38px 0 46px; text-align:center; color:var(--muted); font-size:13.5px}
+  footer img{width:52px; display:block; margin:0 auto 8px; opacity:.9}
+  @media(max-width:640px){
+    .head h1{font-size:22px}
+    .shots{grid-template-columns:1fr}
+    .cta{flex-direction:column; align-items:stretch; text-align:center}
+    a.btn{text-align:center}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="head">
+      <img src="logo.png" alt="سينو بلاست">
+      <div>
+        <h1>حزمة الحسابات — سينو بلاست</h1>
+        <p>30 ملف Excel للحسابات الداخلية للمصنع: دفاتر ونماذج وتقارير جاهزة للطباعة</p>
+      </div>
+    </div>
+    <ul class="chips">
+      <li>30 ملف</li>
+      <li>3.7 ميجا مضغوطة</li>
+      <li>كل ورقة A4 عربي RTL</li>
+      <li>معادلات جاهزة</li>
+      <li>لوجو سينو بلاست على كل ملف</li>
+    </ul>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="cta">
+    <div>
+      <div class="t">نزّل الحزمة كاملة</div>
+      <div class="s">ملف ZIP واحد فيه الـ30 ملف، مقسومين بأرقام وأسماء واضحة</div>
+    </div>
+    <a class="btn" href="senno-plast-30-accounts.zip" download>
+      تحميل الحزمة
+      <span>ZIP — 3.7 ميجا</span>
+    </a>
+  </div>
+
+  <h2>شكل الملفات <small>صور من ملفات الحزمة نفسها</small></h2>
+  <div class="shots">
+    <figure>
+      <img src="preview-1.png" alt="قائمة الدخل الشهرية">
+      <figcaption>قائمة الدخل الشهرية — البنود الفرعية بتتحسب لوحدها</figcaption>
+    </figure>
+    <figure>
+      <img src="preview-2.png" alt="ورقة تكلفة المنتج والتسعير">
+      <figcaption>ورقة تكلفة المنتج والتسعير — من الخامة لسعر البيع</figcaption>
+    </figure>
+  </div>
+
+  <h2>الملفات <small>7 أقسام، 30 ملف</small></h2>
+
+  <div class="group">
+    <h3>1. الأساسيات والسياسات</h3>
+    <p class="note">القواعد اللي بتمشي عليها الحسابات: مين يعتمد، وإمتى يُقفل الشهر.</p>
+    <ol class="files">
+      <li><span class="n">01</span><span class="f">سياسة وإجراءات الحسابات<span class="d">الهدف والنطاق والمبادئ والمسؤوليات والاعتمادات والإقفال والحفظ</span></span></li>
+      <li><span class="n">02</span><span class="f">دليل الحسابات<span class="d">أكواد كل الحسابات: أصول، خصوم، إيرادات، مصروفات — 4 صفحات</span></span></li>
+      <li><span class="n">03</span><span class="f">الصلاحيات وحدود الاعتماد<span class="d">مين يعتمد إيه ولحد كام، وقواعد الفصل بين المهام</span></span></li>
+      <li><span class="n">04</span><span class="f">سجل المستندات والأرشيف<span class="d">حصر مستندات الشهر ومواضع حفظها</span></span></li>
+      <li><span class="n">05</span><span class="f">سجل الأصول الثابتة والإهلاك<span class="d">كل ماكينة وإسطمبة بقيمتها وإهلاكها والقيمة الدفترية</span></span></li>
+      <li><span class="n">06</span><span class="f">سجل العهد والأمانات<span class="d">العهد اللي خرجت ولمين وإمتى رجعت</span></span></li>
+    </ol>
+  </div>
+
+  <div class="group">
+    <h3>2. الدفاتر المحاسبية</h3>
+    <p class="note">الدفاتر الأساسية مترابطة: اليومية ← الأستاذ ← الميزان.</p>
+    <ol class="files">
+      <li><span class="n">07</span><span class="f">دفتر اليومية<span class="d">كل القيود بالتاريخ مع إجمالي مدين ودائن في كل صفحة</span></span></li>
+      <li><span class="n">08</span><span class="f">دفتر الأستاذ<span class="d">كارت حساب واحد بالتفصيل والرصيد بيتحسب بعد كل حركة</span></span></li>
+      <li><span class="n">09</span><span class="f">ميزان المراجعة<span class="d">أرصدة كل الحسابات وخانة تقول «متوازن» أو «غير متوازن»</span></span></li>
+      <li><span class="n">10</span><span class="f">قيود التسوية الشهرية<span class="d">المستحقات والمقدمات والإهلاك وفروق الجرد</span></span></li>
+    </ol>
+  </div>
+
+  <div class="group">
+    <h3>3. الخزينة والبنك</h3>
+    <p class="note">النقدية والبنك: حركة، مطابقة، وعد نقدية.</p>
+    <ol class="files">
+      <li><span class="n">11</span><span class="f">حركة الخزينة<span class="d">وارد ومنصرف والرصيد بعد كل حركة</span></span></li>
+      <li><span class="n">12</span><span class="f">حركة البنك<span class="d">إيداعات وصرف بالشيك أو التحويل مع الرصيد</span></span></li>
+      <li><span class="n">13</span><span class="f">تسوية بنك<span class="d">مطابقة كشف البنك مع الدفاتر في نهاية الشهر</span></span></li>
+      <li><span class="n">14</span><span class="f">جرد الخزينة (عد النقدية)<span class="d">الفئات × العدد = المبلغ، والفرق وسببه</span></span></li>
+    </ol>
+  </div>
+
+  <div class="group">
+    <h3>4. العملاء والموردون</h3>
+    <p class="note">مين عليه فلوس، ومين له فلوس، ومن كام يوم.</p>
+    <ol class="files">
+      <li><span class="n">15</span><span class="f">كشف حساب عميل<span class="d">فواتير وتحصيلات والرصيد المستحق مع توقيع المطابقة</span></span></li>
+      <li><span class="n">16</span><span class="f">كشف حساب مورد<span class="d">فواتير ومسددات والرصيد المستحق للمورد</span></span></li>
+      <li><span class="n">17</span><span class="f">أعمار الديون<span class="d">أرصدة العملاء والموردين مقسمة 30 / 60 / 90 / أكثر</span></span></li>
+      <li><span class="n">18</span><span class="f">إشعار مدين / دائن<span class="d">تعديل على رصيد بسبب مرتجع أو خصم أو فرق سعر</span></span></li>
+    </ol>
+  </div>
+
+  <div class="group">
+    <h3>5. المصروفات ومراكز التكلفة</h3>
+    <p class="note">كل مصروف بمركز تكلفته، وكل سلفة بتتسوّى بمستند.</p>
+    <ol class="files">
+      <li><span class="n">19</span><span class="f">نموذج مصروف نقدي<span class="d">المصروفات الصغيرة من الخزينة بمستندها وتوقيعها</span></span></li>
+      <li><span class="n">20</span><span class="f">طلب سلفة وتسوية عهدة<span class="d">سلفة لغرض محدد وتسويتها بمستندات</span></span></li>
+      <li><span class="n">21</span><span class="f">مراكز التكلفة وتوزيع المصروفات<span class="d">كود لكل قسم وماكينة، وأساس توزيع المصروف المشترك</span></span></li>
+      <li><span class="n">22</span><span class="f">سجل المصروفات الشهرية<span class="d">كل مصروفات الشهر في سجل واحد وتلخيصها</span></span></li>
+    </ol>
+  </div>
+
+  <div class="group">
+    <h3>6. التكاليف والتسعير</h3>
+    <p class="note">تكلفة القطعة الحقيقية، عشان السعر ميطلعش أرخص من التكلفة.</p>
+    <ol class="files">
+      <li><span class="n">23</span><span class="f">ورقة تكلفة المنتج والتسعير<span class="d">خامة وأجور وطاقة وإهلاك وتعبئة ← تكلفة القطعة والسعر</span></span></li>
+      <li><span class="n">24</span><span class="f">تكلفة ساعة تشغيل الماكينة<span class="d">التكاليف الشهرية ÷ ساعات التشغيل الفعلية</span></span></li>
+      <li><span class="n">25</span><span class="f">مقارنة التسعير وهامش الربح<span class="d">أكتر من منتج في صفحة: التكلفة والسعر والهامش والقرار</span></span></li>
+    </ol>
+  </div>
+
+  <div class="group">
+    <h3>7. التقارير والموازنات</h3>
+    <p class="note">اللي الإدارة بتقراه آخر الشهر.</p>
+    <ol class="files">
+      <li><span class="n">26</span><span class="f">قائمة الدخل الشهرية<span class="d">من المبيعات لصافي الربح مع مقارنة بالشهر السابق</span></span></li>
+      <li><span class="n">27</span><span class="f">الميزانية العمومية المبسطة<span class="d">الأصول والخصوم وحقوق الملكية وخانة الفرق</span></span></li>
+      <li><span class="n">28</span><span class="f">الموازنة التقديرية ومقارنة الفعلي<span class="d">موازنة مقابل فعلي والانحراف ونسبة التنفيذ</span></span></li>
+      <li><span class="n">29</span><span class="f">التقرير الشهري للإدارة<span class="d">الأرقام الرئيسية وأسباب الانحراف والقرارات المطلوبة</span></span></li>
+      <li><span class="n">30</span><span class="f">لوحة مؤشرات الحسابات<span class="d">12 مؤشر محاسبي في صفحة واحدة</span></span></li>
+    </ol>
+  </div>
+
+  <div class="how">
+    <strong>إزاي تستخدمها</strong>
+    <ol>
+      <li>نزّل الـZIP وفكّه. هتلاقي فولدر فيه 30 ملف مرقمين من 01 لـ30.</li>
+      <li>ابدأ بـ 01 و02 و03: السياسة ودليل الحسابات وحدود الاعتماد — دول الأساس اللي كل النماذج بتشاور عليه.</li>
+      <li>أي خانة مبلغ أو نسبة مش معروفة سيبها فاضية. الخانات الفاضية هي اللي بتتكتب بالقلم أو على الكيبورد، والمعادلات بتشتغل لوحدها.</li>
+      <li>المستهدف إن كل شهر يطلع منه: ميزان مراجعة + قائمة دخل + تقرير للإدارة، من نفس الملفات.</li>
+    </ol>
+  </div>
+
+  <footer>
+    <img src="logo.png" alt="">
+    حزمة الحسابات — مصنع سينو بلاست · نماذج داخلية للاستخدام في المصنع
+  </footer>
+</div>
+</body>
+</html>
